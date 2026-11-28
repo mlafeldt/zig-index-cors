@@ -1,10 +1,10 @@
 {
   "upstream": "https://ziglang.org/download/index.json",
-  "mirrored_at": "2026-11-27T23:39:30Z",
-  "last_modified": "Fri, 27 Nov 2026 23:02:41 GMT",
-  "etag": "\"6b0a0c11-160b2\"",
+  "mirrored_at": "2026-11-28T22:13:00Z",
+  "last_modified": "Sat, 28 Nov 2026 13:08:55 GMT",
+  "etag": "\"6b0ad267-160b2\"",
   "master": {
-    "version": "0.18.0-dev.1327+c851a1daa",
-    "date": "2026-11-27"
+    "version": "0.18.0-dev.1335+e73250965",
+    "date": "2026-11-28"
   }
 }
