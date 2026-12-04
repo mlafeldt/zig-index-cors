@@ -1,153 +1,153 @@
 {
   "master": {
-    "version": "0.18.0-dev.1385+f20d3fbca",
-    "date": "2026-12-02",
+    "version": "0.18.0-dev.1399+c621b773a",
+    "date": "2026-12-03",
     "docs": "https://ziglang.org/documentation/master/",
     "stdDocs": "https://ziglang.org/documentation/master/std/",
     "src": {
-      "tarball": "https://ziglang.org/builds/zig-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "202dd745891e3449c8f1bd4080c46464b15fd9a6f87707e3e29b92a1a55a771f",
-      "size": "23317616"
+      "tarball": "https://ziglang.org/builds/zig-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "d28c87ba0a337dc0d24405cd1f36ec4da7e0e9c7ca4855b7ea7933b3a6096f66",
+      "size": "23317344"
     },
     "bootstrap": {
-      "tarball": "https://ziglang.org/builds/zig-bootstrap-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "1c30aae1180bc8279f942adb5061bb45d5f8d21d3d32c14016009acccd73a033",
-      "size": "63391816"
+      "tarball": "https://ziglang.org/builds/zig-bootstrap-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "c6003e09e550ed7b7918b7c27ce72a2520128b567da344565410949a2f0624e4",
+      "size": "63394212"
     },
     "x86_64-macos": {
-      "tarball": "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "26b3f543eed026f71efb46b9c669ed0b7c27862af63e5ced650e4b349f73f2a0",
-      "size": "61193100"
+      "tarball": "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "588fdfc1a7d5cc45369de27c3ec45a534a1598d4c445d0eda1d4f98073588f24",
+      "size": "61169028"
     },
     "aarch64-macos": {
-      "tarball": "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "cedadc089529cd87f3c52cfa6aeb27229f9bf62c5675c7416487c0c2a932b4ee",
-      "size": "55481044"
+      "tarball": "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "a0b4c2ae5e04844563f05b4b1aa1a03392704fc2e1c719aea8fe774f6f085409",
+      "size": "55492148"
     },
     "x86_64-linux": {
-      "tarball": "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "0f309cc4209ec23d27da5755a187d77eee889c3c38eab9f3e30922d71e494c34",
-      "size": "59316112"
+      "tarball": "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "60a68dffb30c893a62182220e084cc6b06afe52090c4922ba9f39a9625adbb52",
+      "size": "59295784"
     },
     "aarch64-linux": {
-      "tarball": "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "22fcb8a76e92bc39a5b4e60d36b3e4aa46a4c257161ac85abb93ae08ff05f7af",
-      "size": "54573396"
+      "tarball": "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "3aa57deb0c56c6756e1f4e09e3bbd2ef8b714b52085753bfef58953589208fed",
+      "size": "54582624"
     },
     "arm-linux": {
-      "tarball": "https://ziglang.org/builds/zig-arm-linux-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "00ee71d6093477c4114eb14d42a4844d859c592d080d62bb4c65896de25f9769",
-      "size": "55263360"
+      "tarball": "https://ziglang.org/builds/zig-arm-linux-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "0c6be14cb5f355752f149d7567e57e7a93daf8527ccefe0e7ef591a1ef34c73d",
+      "size": "55260152"
     },
     "riscv64-linux": {
-      "tarball": "https://ziglang.org/builds/zig-riscv64-linux-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "7d179a103e4b945488829bbb11dbf248866ec7b59d0e212459f75e775b1d75c1",
-      "size": "58328832"
+      "tarball": "https://ziglang.org/builds/zig-riscv64-linux-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "ada33291aa1bc67ed604c94138d699876f38be0d78bbe386d2385437eb2b76e0",
+      "size": "58330336"
     },
     "powerpc64le-linux": {
-      "tarball": "https://ziglang.org/builds/zig-powerpc64le-linux-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "f3ede911b31c6e25733f4fb6f98e4aa2dc2138138257be36e4346b6a677d2183",
-      "size": "58798176"
+      "tarball": "https://ziglang.org/builds/zig-powerpc64le-linux-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "7d1767224733885f7683fa2392d43d7b02e6029c0f69a18edc11ec15437b2856",
+      "size": "58800364"
     },
     "x86-linux": {
-      "tarball": "https://ziglang.org/builds/zig-x86-linux-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "222b0799e6e90d2fac6f9999dc00fbb6b93be3b64803782243e3196d6ecaeabd",
-      "size": "61814184"
+      "tarball": "https://ziglang.org/builds/zig-x86-linux-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "63e23e01f1f5d161b02f11465e37c3dc3f5570ec66d321e7349bd8e8d1d7a6f3",
+      "size": "61834012"
     },
     "loongarch64-linux": {
-      "tarball": "https://ziglang.org/builds/zig-loongarch64-linux-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "2e61b4c12ba1777219054a4b7c399e88b6080a9af2f729f01424e3566d549f45",
-      "size": "55816524"
+      "tarball": "https://ziglang.org/builds/zig-loongarch64-linux-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "71722773b0eccce9e2444db1d0f9219bc63a292c46adde3430bac328f9a2059b",
+      "size": "55799924"
     },
     "s390x-linux": {
-      "tarball": "https://ziglang.org/builds/zig-s390x-linux-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "560c56e27e3c42fa8953c06205deb898839515cdcc46259a1a40ecf68ddd78dd",
-      "size": "59270688"
+      "tarball": "https://ziglang.org/builds/zig-s390x-linux-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "8c83e4503d99f6a50d1795ced6d5ab43412c6aeb25cc4d926e17132328e6b5be",
+      "size": "59296812"
     },
     "x86_64-windows": {
-      "tarball": "https://ziglang.org/builds/zig-x86_64-windows-0.18.0-dev.1385+f20d3fbca.zip",
-      "shasum": "95c8933922f5870e559b7d0764ff195eac805e08fb4c74d3108d4c10c00f4adc",
-      "size": "103274311"
+      "tarball": "https://ziglang.org/builds/zig-x86_64-windows-0.18.0-dev.1399+c621b773a.zip",
+      "shasum": "b5dd26ea06d98ca10f7672b8ee80f8d1a13af7fafcbc051ba20c378281bbc361",
+      "size": "103275489"
     },
     "aarch64-windows": {
-      "tarball": "https://ziglang.org/builds/zig-aarch64-windows-0.18.0-dev.1385+f20d3fbca.zip",
-      "shasum": "7e3b62dcbe925a80d845f9181832f624351eac48b80d07ef17cc6206211ae9d2",
-      "size": "98700628"
+      "tarball": "https://ziglang.org/builds/zig-aarch64-windows-0.18.0-dev.1399+c621b773a.zip",
+      "shasum": "9d2f6fde277312c011d88251e3dda2fbb5fab03039e63357bca29e5685605a01",
+      "size": "98700795"
     },
     "x86-windows": {
-      "tarball": "https://ziglang.org/builds/zig-x86-windows-0.18.0-dev.1385+f20d3fbca.zip",
-      "shasum": "e7b033916d4407abcf8e08b9ab103cb3557e4098d790318d6beb00b6c527618c",
-      "size": "105239025"
+      "tarball": "https://ziglang.org/builds/zig-x86-windows-0.18.0-dev.1399+c621b773a.zip",
+      "shasum": "4c3afbca7fde045b24b9b801c4aa5a6c34631eaaaabdf0b0595ed402c017f974",
+      "size": "105241102"
     },
     "aarch64-freebsd": {
-      "tarball": "https://ziglang.org/builds/zig-aarch64-freebsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "629695a288209bd14c7389173098ad6896303020842f9c9c28c0446543420605",
-      "size": "54578664"
+      "tarball": "https://ziglang.org/builds/zig-aarch64-freebsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "bfafbeda421d51b0ff7cb9f968de1984a05e328d634693b53ce0cb82af14e059",
+      "size": "54568336"
     },
     "arm-freebsd": {
-      "tarball": "https://ziglang.org/builds/zig-arm-freebsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "ebd9ce13d8276fb46347ff35d3a3e9770a9929ed8aee4561feca40a60430e0fd",
-      "size": "55610988"
+      "tarball": "https://ziglang.org/builds/zig-arm-freebsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "60d534ecf91f73284342252b3536c78e323289fbc3ab88675cbbc940cfd8b2a9",
+      "size": "55628320"
     },
     "powerpc64le-freebsd": {
-      "tarball": "https://ziglang.org/builds/zig-powerpc64le-freebsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "3a9bd53cba84f90b5726cbc5654bbb97ed32267dd793175428ed58ceaa6840cf",
-      "size": "58867760"
+      "tarball": "https://ziglang.org/builds/zig-powerpc64le-freebsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "1a84870af9222e2c46c7d07b262e599e3c7aa0a48655e9775df1681dcf62ca68",
+      "size": "58876032"
     },
     "riscv64-freebsd": {
-      "tarball": "https://ziglang.org/builds/zig-riscv64-freebsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "fba2756262b82603da69b181bc9e44a59228a26252fdad4e5db74b89dda8168b",
-      "size": "58277116"
+      "tarball": "https://ziglang.org/builds/zig-riscv64-freebsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "1851f622781d780f07e6543d53368aa9424eb90dd1e6c0cae1ec7b26793e729c",
+      "size": "58286400"
     },
     "x86_64-freebsd": {
-      "tarball": "https://ziglang.org/builds/zig-x86_64-freebsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "ed4cf4023d59eea74353bc4f7a4aa0e2b5082077e74f88b9748ee8dec0fd7ce3",
-      "size": "59433796"
+      "tarball": "https://ziglang.org/builds/zig-x86_64-freebsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "271c8c9792c9c000282c257c5d97aff330f81f72aa56b6e1b9361ed44b6e5cf2",
+      "size": "59419684"
     },
     "aarch64-netbsd": {
-      "tarball": "https://ziglang.org/builds/zig-aarch64-netbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "80da366b725734ec206b8b03cfa813f0ae71bc2128df1b4e204d7f9e59b8321b",
-      "size": "54498284"
+      "tarball": "https://ziglang.org/builds/zig-aarch64-netbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "3875cc0dda93f309a2e6cfe18bc74ca957d3c60413d4a815e5ad8f5ac3ebf7e3",
+      "size": "54501220"
     },
     "arm-netbsd": {
-      "tarball": "https://ziglang.org/builds/zig-arm-netbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "3c830f8f9477f55427ab40468392d6bebc21bc917d98ec75bf3d85bb70ecbaba",
-      "size": "56756140"
+      "tarball": "https://ziglang.org/builds/zig-arm-netbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "c31bbc83791addd88465fc5504ccd08d13b8c452c67324ff0d0c82687396d0e1",
+      "size": "56777216"
     },
     "riscv64-netbsd": {
-      "tarball": "https://ziglang.org/builds/zig-riscv64-netbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "ad74c768d83ffceeda353288bdd6f4ef20901a2a5d7eead93de0d039ef69355b",
-      "size": "58219896"
+      "tarball": "https://ziglang.org/builds/zig-riscv64-netbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "ee5353d87586bd58e9d885267db7b3dcc79d9e2977613971782ae86d5560dfdc",
+      "size": "58199800"
     },
     "x86-netbsd": {
-      "tarball": "https://ziglang.org/builds/zig-x86-netbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "bd27fca2b7cb205f1979306cd6f14dfb43cf5f260aaa53e309abf659dd3d5164",
-      "size": "62272476"
+      "tarball": "https://ziglang.org/builds/zig-x86-netbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "fbe8dfcbfaa024816fe5dac3c3ce2218f39bce5c34662580a902c52ce51f6e4f",
+      "size": "62285836"
     },
     "x86_64-netbsd": {
-      "tarball": "https://ziglang.org/builds/zig-x86_64-netbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "0ec0b973e35728ffb2f862ccfea2b816c45fa8abf5fbc82097135831f1b8fe18",
-      "size": "59344468"
+      "tarball": "https://ziglang.org/builds/zig-x86_64-netbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "0abd72ef7e9a4e42cf404f6c4fc20da8917ea8df2238524cfb6c36bf6d1f55cc",
+      "size": "59339276"
     },
     "aarch64-openbsd": {
-      "tarball": "https://ziglang.org/builds/zig-aarch64-openbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "278e4922600716b050c52ac6e110c81ff1549b81786e0a5e615d6d7d30838d81",
-      "size": "54982280"
+      "tarball": "https://ziglang.org/builds/zig-aarch64-openbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "c313fb7df95c1777428ade081721b7b1485b9bfa457da17eb553a61286424f98",
+      "size": "54966468"
     },
     "arm-openbsd": {
-      "tarball": "https://ziglang.org/builds/zig-arm-openbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "255faa3e54225e2c3bb91e44840565603c644d6bbf592b2b35fa378afd2d2a6c",
-      "size": "55477540"
+      "tarball": "https://ziglang.org/builds/zig-arm-openbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "8ecbebb56a7277358b080b8c58f467f03740ec34158e2f960d57443e4a26f482",
+      "size": "55459160"
     },
     "riscv64-openbsd": {
-      "tarball": "https://ziglang.org/builds/zig-riscv64-openbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "9f22a0ce3b3a3ea4930403b5e9a0f39a5265efafde0b6c622bf8c955bd028c7f",
-      "size": "58696684"
+      "tarball": "https://ziglang.org/builds/zig-riscv64-openbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "91bfad57a7b5b669939ae39e1d9ef5fccf067467505156457872ab90c91e2b6b",
+      "size": "58700448"
     },
     "x86_64-openbsd": {
-      "tarball": "https://ziglang.org/builds/zig-x86_64-openbsd-0.18.0-dev.1385+f20d3fbca.tar.xz",
-      "shasum": "c32f1534c8e3ade939c15af2c311fde8acf6043511a0b60e884098e8ee4d760f",
-      "size": "60664664"
+      "tarball": "https://ziglang.org/builds/zig-x86_64-openbsd-0.18.0-dev.1399+c621b773a.tar.xz",
+      "shasum": "534fd1e495579547c0eebffac6fdcc46ed10d257c6c6b577bdf23383aeec211f",
+      "size": "60651332"
     }
   },
   "0.17.1": {
